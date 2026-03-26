@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top 5 Favorite Things</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header sticky-nav">
+    <img src="pics/logo.jpeg" alt="Bugema University Logo" class="header-logo">
+    <div class="header-content">
+      <h1>Top 5 Favorite Things</h1>
+      <p>This page uses both ordered and unordered lists as required in the task.</p>
+      
+      <nav class="breadcrumb" aria-label="Breadcrumb navigation">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="department.html">Department</a>
+        <span>/</span>
+        <span>Favorites</span>
+      </nav>
+      
+      <div class="search-container">
+        <input type="search" class="search-input" placeholder="Search website..." aria-label="Search">
+        <button class="search-button" aria-label="Submit search">🔍</button>
+      </div>
+      
+      <button class="nav-toggle" onclick="toggleNavigation()" aria-expanded="false" aria-controls="main-navigation">
+        ☰ Menu
+      </button>
+      
+      <nav id="main-navigation" class="site-nav">
+        <a href="index.html">Project Home</a>
+        <a href="department.html">Department Page</a>
+        <a href="staff.html">Staff</a>
+        <a href="profile.html">Profile</a>
+        <a href="favorites.html" class="active">Favorites</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="links.html">Links</a>
+        <a href="registration.html">Registration</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>My Top 5 Favorite Foods</h2>
+      <ol>
+        <li>Pizza</li>
+        <li>Chicken</li>
+        <li>Rice</li>
+        <li>Burger</li>
+        <li>Ice Cream</li>
+      </ol>
+
+      <h2>Other Things I Enjoy</h2>
+      <ul>
+        <li>Watching movies</li>
+        <li>Playing video games</li>
+        <li>Listening to music</li>
+        <li>Travelling with friends</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>List page for my favorites</p>
+  </footer>
+</body>
+</html>

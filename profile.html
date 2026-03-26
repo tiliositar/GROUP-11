@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesly Profile</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header sticky-nav">
+    <img src="pics/logo.jpeg" alt="Bugema University Logo" class="header-logo">
+    <div class="header-content">
+      <h1>Personal Profile Page</h1>
+      <p>This page presents one group member with a bio, hobbies, and a picture.</p>
+      
+      <nav class="breadcrumb" aria-label="Breadcrumb navigation">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="department.html">Department</a>
+        <span>/</span>
+        <span>Profile</span>
+      </nav>
+      
+      <div class="search-container">
+        <input type="search" class="search-input" placeholder="Search website..." aria-label="Search">
+        <button class="search-button" aria-label="Submit search">🔍</button>
+      </div>
+      
+      <button class="nav-toggle" onclick="toggleNavigation()" aria-expanded="false" aria-controls="main-navigation">
+        ☰ Menu
+      </button>
+      
+      <nav id="main-navigation" class="site-nav">
+        <a href="index.html">Project Home</a>
+        <a href="department.html">Department Page</a>
+        <a href="staff.html">Staff</a>
+        <a href="profile.html" class="active">Profile</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="links.html">Links</a>
+        <a href="registration.html">Registration</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="grid">
+    <section class="card">
+      <h2>Lesly Tilio</h2>
+      <p>Hello! My name is Lesly. I am a student who enjoys technology, creativity, and learning new digital skills. I am especially interested in web design and software development because they allow me to build useful solutions for everyday problems.</p>
+      <h3>My Hobbies</h3>
+      <ul>
+        <li>Programming simple web pages</li>
+        <li>Watching movies</li>
+        <li>Playing games</li>
+        <li>Reading technology blogs</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Profile Photo</h2>
+      <div class="profile-image-frame">
+        <img src="pics/image.png" alt="Portrait of Lesly Tilio">
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Profile page.</p>
+  </footer>
+</body>
+</html>

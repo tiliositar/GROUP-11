@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About the Department</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header sticky-nav">
+    <img src="pics/logo.jpeg" alt="Bugema University Logo" class="header-logo">
+    <div class="header-content">
+      <h1>About the Department</h1>
+      <p>Learn more about what the department offers and how students grow here.</p>
+      
+      <nav class="breadcrumb" aria-label="Breadcrumb navigation">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="department.html">Department</a>
+        <span>/</span>
+        <span>About</span>
+      </nav>
+      
+      <div class="search-container">
+        <input type="search" class="search-input" placeholder="Search website..." aria-label="Search">
+        <button class="search-button" aria-label="Submit search">🔍</button>
+      </div>
+      
+      <button class="nav-toggle" onclick="toggleNavigation()" aria-expanded="false" aria-controls="main-navigation">
+        ☰ Menu
+      </button>
+      
+      <nav id="main-navigation" class="site-nav">
+        <a href="index.html">Project Home</a>
+        <a href="home.html">Home</a>
+        <a href="staff.html">Staff</a>
+        <a href="about.html" class="active">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="grid">
+    <section class="card">
+      <h2>Our Mission</h2>
+      <p>The Department of Computing and Informatics aims to equip students with practical and professional technology skills. We focus on innovation, problem solving, and responsible use of digital tools.</p>
+    </section>
+
+    <section class="card">
+      <h2>Programs and Skills</h2>
+      <p>Students learn software development, web design, networking, database systems, cyber security, and digital communication. These courses help them become ready for both further study and employment.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Mini website about page for Task 7.</p>
+  </footer>
+</body>
+</html>

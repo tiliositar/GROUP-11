@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Faculty & Staff - Computing Department</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <header class="page-header sticky-nav">
+    <img src="pics/logo.jpeg" alt="Bugema University Logo" class="header-logo">
+    <div class="header-content">
+      <h1>Faculty & Staff</h1>
+      <p>Meet the dedicated team behind the Department of Computing and Informatics.</p>
+      
+      <nav class="breadcrumb" aria-label="Breadcrumb navigation">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="department.html">Department</a>
+        <span>/</span>
+        <span>Staff</span>
+      </nav>
+      
+      <div class="search-container">
+        <input type="search" class="search-input" placeholder="Search website..." aria-label="Search">
+        <button class="search-button" aria-label="Submit search">🔍</button>
+      </div>
+      
+      <button class="nav-toggle" onclick="toggleNavigation()" aria-expanded="false" aria-controls="main-navigation">
+        ☰ Menu
+      </button>
+      
+      <nav id="main-navigation" class="site-nav">
+        <a href="index.html">Project Home</a>
+        <a href="home.html">Home</a>
+        <a href="staff.html" class="active">Staff</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="grid">
+      <article class="card staff-card">
+        <div class="staff-profile">
+          <img src="pics/Balagade.jpeg" alt="Dr. Balagade - Head of Department" class="staff-photo">
+          <div class="staff-info">
+            <h2>Dr. Balagade</h2>
+            <p><strong>Title:</strong> Senior Lecturer</p>
+            <p><strong>Qualifications:</strong> PhD in Computer Science, MSc. IT</p>
+            <p><strong>Research Interests:</strong> Artificial Intelligence and Data Mining.</p>
+            <p><strong>Contact:</strong> <a href="mailto:j.okello@bugemauniv.ac.ug">j.okello@bugemauniv.ac.ug</a></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card staff-card">
+        <div class="staff-profile">
+          <img src="pics/Grace.jpeg" alt="Ms. Nalwoga Grace - Senior Lecturer" class="staff-photo">
+          <div class="staff-info">
+            <h2>Ms. Nalwoga Grace</h2>
+            <p><strong>Title:</strong> Secretary science and technology</p>
+            <p><strong>Qualifications:</strong> MSc. in Software Engineering</p>
+            <p><strong>Research Interests:</strong> Cyber Security and Web Technologies.</p>
+            <p><strong>Contact:</strong> <a href="mailto:s.namono@bugemauniv.ac.ug">s.namono@bugemauniv.ac.ug</a></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card staff-card">
+        <div class="staff-profile">
+          <img src="pics/hudson.jpeg" alt="Mr. Huddson - Lab Instructor" class="staff-photo">
+          <div class="staff-info">
+            <h2>Mr. Huddson</h2>
+            <p><strong>Title:</strong> Senior Lecturer</p>
+            <p><strong>Qualifications:</strong> BSc. in Information Systems</p>
+            <p><strong>Research Interests:</strong> Software Development and Hardware Maintenance.</p>
+            <p><strong>Contact:</strong> <a href="mailto:d.musoke@bugemauniv.ac.ug">d.musoke@bugemauniv.ac.ug</a></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card staff-card">
+        <div class="staff-profile">
+          <img src="pics/Albert .W.jpeg" alt="Prof. Albert Williams - Professor of Computer Science" class="staff-photo">
+          <div class="staff-info">
+            <h2>Prof. Albert Walusimbi</h2>
+            <p><strong>Title:</strong> Professor of Computer Networking</p>
+            <p><strong>Qualifications:</strong> PhD in Computer Networking, MSc. Software Engineering</p>
+            <p><strong>Research Interests:</strong> Machine Learning, Algorithm Design, and Computational Theory.</p>
+            <p><strong>Contact:</strong> <a href="mailto:a.williams@bugemauniv.ac.ug">a.williams@bugemauniv.ac.ug</a></p>
+          </div>
+        </div>
+      </article>
+
+      <article class="card staff-card">
+        <div class="staff-profile">
+          <img src="pics/Magaret.jpeg" alt="Dr. Magaret - Dean of Sch. of Science and Technology" class="staff-photo">
+          <div class="staff-info">
+            <h2>Dr. Magaret</h2>
+            <p><strong>Title:</strong> Dean of Sch. of Science and technology</p>
+            <p><strong>Qualifications:</strong> PhD in Information Technology, MSc. Database Systems</p>
+            <p><strong>Research Interests:</strong> Database Management, Data Analytics, and Information Security.</p>
+            <p><strong>Contact:</strong> <a href="mailto:g.nakato@bugemauniv.ac.ug">g.nakato@bugemauniv.ac.ug</a></p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="card" style="margin-top: 20px;">
+      <h2>Academic Collaboration</h2>
+      <p>Our faculty members are active researchers and are available for student consultation during office hours.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Bugema University - Department of Computing and Informatics</p>
+    <nav class="footer-nav">
+      <a href="index.html">Home</a> | 
+      <a href="home.html">Department</a> | 
+      <a href="staff.html">Staff</a> | 
+      <a href="about.html">About</a> | 
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+  
+  <script>
+    function toggleNavigation() {
+      const nav = document.getElementById('main-navigation');
+      const toggle = document.querySelector('.nav-toggle');
+      
+      nav.classList.toggle('active');
+      const isExpanded = nav.classList.contains('active');
+      toggle.setAttribute('aria-expanded', isExpanded);
+      toggle.innerHTML = isExpanded ? '✕ Close' : '☰ Menu';
+    }
+    
+    // Close menu when clicking outside
+    document.addEventListener('click', function(event) {
+      const nav = document.getElementById('main-navigation');
+      const toggle = document.querySelector('.nav-toggle');
+      
+      if (!nav.contains(event.target) && !toggle.contains(event.target)) {
+        nav.classList.remove('active');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.innerHTML = '☰ Menu';
+      }
+    });
+  </script>
+</body>
+</html>

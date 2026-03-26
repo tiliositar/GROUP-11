@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Department Weekly Timetable</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header sticky-nav">
+    <img src="pics/logo.jpeg" alt="Bugema University Logo" class="header-logo">
+    <div class="header-content">
+      <h1>Weekly Department Timetable</h1>
+      <p>The provided timetable for the department.</p>
+      
+      <nav class="breadcrumb" aria-label="Breadcrumb navigation">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="department.html">Department</a>
+        <span>/</span>
+        <span>Timetable</span>
+      </nav>
+      
+      <div class="search-container">
+        <input type="search" class="search-input" placeholder="Search website..." aria-label="Search">
+        <button class="search-button" aria-label="Submit search">🔍</button>
+      </div>
+      
+      <button class="nav-toggle" onclick="toggleNavigation()" aria-expanded="false" aria-controls="main-navigation">
+        ☰ Menu
+      </button>
+      
+      <nav id="main-navigation" class="site-nav">
+        <a href="index.html">Project Home</a>
+        <a href="department.html">Department Page</a>
+        <a href="staff.html">Staff</a>
+        <a href="profile.html">Profile</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="timetable.html" class="active">Timetable</a>
+        <a href="links.html">Links</a>
+        <a href="registration.html">Registration</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="card" border="1">
+      <table>
+        <caption>Department of Computing and Informatics Weekly Timetable</caption>
+        <tr>
+          <th>Day</th>
+          <th>Course</th>
+          <th>Lecturer</th>
+          <th>Time</th>
+        </tr>
+        <tr>
+          <td>Monday</td>
+          <td>Computer Networks and Data Communication</td>
+          <td>Mr. Laban</td>
+          <td>9:00 AM - 11:00 AM</td>
+        </tr>
+        <tr>
+          <td>Tuesday</td>
+          <td>Wireless Networks</td>
+          <td>Mr. Lordfick</td>
+          <td>9:00 AM - 11:00 AM</td>
+        </tr>
+        <tr>
+          <td>Wednesday</td>
+          <td>Introduction to Linux</td>
+          <td>Mr. David</td>
+          <td>2:00 PM - 4:00 PM</td>
+        </tr>
+        <tr>
+          <td>Thursday</td>
+          <td>Internet and Web Programming</td>
+          <td>Mr. Albert</td>
+          <td>2:00 PM - 4:00 PM</td>
+        </tr>
+        <tr>
+          <td>Friday</td>
+          <td>Cyber Security</td>
+          <td>Mr. Peter</td>
+          <td>11:00 AM - 1:00 PM</td>
+        </tr>
+        <tr>
+          <td>Saturday</td>
+          <td>Database Systems Practice</td>
+          <td>Ms. Sarah</td>
+          <td>10:00 AM - 12:00 PM</td>
+        </tr>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Timetable page for Department of Computing and Informatics.</p>
+  </footer>
+</body>
+</html>

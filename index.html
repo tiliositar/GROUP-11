@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Department of Computing and Informatics - Bugema University</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  
+  <header class="hero sticky-nav">
+    <img src="pics/logo.jpeg" alt="Bugema University Logo" class="header-logo">
+    <div class="header-content">
+      <h1>Department of Computing and Informatics</h1>
+      <p>Welcome to the official website for the Department of Computing and Informatics at Bugema University.</p>
+      
+      <nav class="breadcrumb" aria-label="Breadcrumb navigation">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Project Home</span>
+      </nav>
+      
+      <div class="search-container">
+        <input type="search" class="search-input" placeholder="Search website..." aria-label="Search">
+        <button class="search-button" aria-label="Submit search">🔍</button>
+      </div>
+      
+      <button class="nav-toggle" onclick="toggleNavigation()" aria-expanded="false" aria-controls="main-navigation">
+        ☰ Menu
+      </button>
+      
+      <nav id="main-navigation" class="site-nav">
+        <a href="index.html" class="active">Project Home</a>
+        <a href="department.html">Department Page</a>
+        <a href="staff.html">Staff</a>
+        <a href="profile.html">Profile</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="links.html">Links</a>
+        <a href="registration.html">Registration</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="grid">
+      <article class="card">
+        <h2>Simple Webpage</h2>
+        <p>A department introduction page with the basic HTML structure, headings, paragraphs, and a horizontal line.</p>
+        <p><a href="department.html">Open the department page</a></p>
+      </article>
+
+      <article class="card">
+        <h2>Personal Profile</h2>
+        <p>A profile page for one group member with a short bio, hobbies, and a photo.</p>
+        <p><a href="profile.html">Open the profile page</a></p>
+      </article>
+
+      <article class="card">
+        <h2>List Page</h2>
+        <p>A page showing top five favorites with both ordered and unordered lists.</p>
+        <p><a href="favorites.html">Open the favorites page</a></p>
+      </article>
+
+      <article class="card">
+        <h2>Timetable</h2>
+        <p>A weekly timetable table using rows, headings, and cells for department courses.</p>
+        <p><a href="timetable.html">Open the timetable</a></p>
+      </article>
+
+      <article class="card">
+        <h2>Links Page</h2>
+        <p>A student resources page with useful external links that open in a new tab.</p>
+        <p><a href="links.html">Open the links page</a></p>
+      </article>
+
+      <article class="card">
+        <h2>Registration Form</h2>
+        <p>A simple student registration form with name, email, gender, and extra helpful fields.</p>
+        <p><a href="registration.html">Open the registration form</a></p>
+      </article>
+
+      <article class="card">
+        <h2>Extra Improvements</h2>
+        <ul>
+          <li>Added one shared stylesheet for all pages.</li>
+          <li>Created this project landing page for quick presentation.</li>
+          <li>Improved navigation and page structure with simple semantic tags.</li>
+          <li>Organized the pages around the main assignment tasks only.</li>
+        </ul>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2024 Bugema University - Department of Computing and Informatics</p>
+    <nav class="footer-nav">
+      <a href="index.html">Home</a> | 
+      <a href="home.html">Department</a> | 
+      <a href="staff.html">Staff</a> | 
+      <a href="about.html">About</a> | 
+      <a href="contact.html">Contact</a>
+    </nav>
+  </footer>
+  
+  <script>
+    function toggleNavigation() {
+      const nav = document.getElementById('main-navigation');
+      const toggle = document.querySelector('.nav-toggle');
+      
+      nav.classList.toggle('active');
+      const isExpanded = nav.classList.contains('active');
+      toggle.setAttribute('aria-expanded', isExpanded);
+      toggle.innerHTML = isExpanded ? '✕ Close' : '☰ Menu';
+    }
+    
+    // Close menu when clicking outside
+    document.addEventListener('click', function(event) {
+      const nav = document.getElementById('main-navigation');
+      const toggle = document.querySelector('.nav-toggle');
+      
+      if (!nav.contains(event.target) && !toggle.contains(event.target)) {
+        nav.classList.remove('active');
+        toggle.setAttribute('aria-expanded', 'false');
+        toggle.innerHTML = '☰ Menu';
+      }
+    });
+  </script>
+</body>
+</html>

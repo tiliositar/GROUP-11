@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Useful Student Links</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header sticky-nav">
+    <img src="pics/logo.jpeg" alt="Bugema University Logo" class="header-logo">
+    <div class="header-content">
+      <h1>Useful Websites for Students</h1>
+      <p>The provided websites for study, coding practice, and research.</p>
+      
+      <nav class="breadcrumb" aria-label="Breadcrumb navigation">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="department.html">Department</a>
+        <span>/</span>
+        <span>Links</span>
+      </nav>
+      
+      <div class="search-container">
+        <input type="search" class="search-input" placeholder="Search website..." aria-label="Search">
+        <button class="search-button" aria-label="Submit search">🔍</button>
+      </div>
+      
+      <button class="nav-toggle" onclick="toggleNavigation()" aria-expanded="false" aria-controls="main-navigation">
+        ☰ Menu
+      </button>
+      
+      <nav id="main-navigation" class="site-nav">
+        <a href="index.html">Project Home</a>
+        <a href="department.html">Department Page</a>
+        <a href="staff.html">Staff</a>
+        <a href="profile.html">Profile</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="links.html" class="active">Links</a>
+        <a href="registration.html">Registration</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <ul>
+        <li><a href="https://www.w3schools.com" target="_blank" rel="noopener noreferrer">W3Schools</a> - Great for learning HTML, CSS, and JavaScript basics.</li>
+        <li><a href="https://www.github.com" target="_blank" rel="noopener noreferrer">GitHub</a> - Useful for storing code and learning from other developers.</li>
+        <li><a href="https://www.coursera.org" target="_blank" rel="noopener noreferrer">Coursera</a> - Offers courses on technology and other subjects.</li>
+        <li><a href="https://www.khanacademy.org" target="_blank" rel="noopener noreferrer">Khan Academy</a> - Helpful for revision and extra learning support.</li>
+        <li><a href="https://www.bugemauniv.ac.ug" target="_blank" rel="noopener noreferrer">Bugema University</a> - For university information and updates.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Links page for the websites</p>
+  </footer>
+</body>
+</html>

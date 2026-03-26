@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Department Webpage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header sticky-nav">
+    <img src="pics/logo.jpeg" alt="Bugema University Logo" class="header-logo">
+    <div class="header-content">
+      <h1>Department of Computing and Informatics</h1>
+      <p>The University Gaints, The IT students</p>
+      
+      <nav class="breadcrumb" aria-label="Breadcrumb navigation">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <a href="department.html">Department</a>
+        <span>/</span>
+        <span>Department Page</span>
+      </nav>
+      
+      <div class="search-container">
+        <input type="search" class="search-input" placeholder="Search website..." aria-label="Search">
+        <button class="search-button" aria-label="Submit search">🔍</button>
+      </div>
+      
+      <button class="nav-toggle" onclick="toggleNavigation()" aria-expanded="false" aria-controls="main-navigation">
+        ☰ Menu
+      </button>
+      
+      <nav id="main-navigation" class="site-nav">
+        <a href="index.html">Project Home</a>
+        <a href="department.html" class="active">Department Page</a>
+        <a href="staff.html">Staff</a>
+        <a href="profile.html">Profile</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="timetable.html">Timetable</a>
+        <a href="links.html">Links</a>
+        <a href="registration.html">Registration</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="card">
+      <p>The Department of Computing and Informatics helps students build strong skills in software development, networking, web design, and information systems. Learners are introduced to modern tools that prepare them for class projects and real workplace challenges.</p>
+      <p>Students study both theory and practical work, which helps them understand how technology solves everyday problems. Group work, lab practice, and presentations also help students become confident communicators and team players.</p>
+      <hr>
+      <p class="muted">Our goal is to prepare creative, disciplined, and job-ready graduates for the digital world.</p>
+      <figure>
+        <img src="pics/department.jpeg" alt="Student working on a computer">
+        <figcaption>Staffs and faculty and students from the Department of Computing and Informatics lunching digital literacy UCDEL at Bugema University</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p>The Department of Computing and Informatics</p>
+  </footer>
+</body>
+</html>
